@@ -1,6 +1,8 @@
 Welcome to the pucrs.sensores_plantas wiki!
 
 Link úteis:
+_Apresentação em PowerPoint:_
+https://docs.google.com/presentation/d/1elxixpSPhwWEMqbjudHZOjdr6Jw0WL2hTbvz7e_f3gM/edit?usp=sharing
 
 _Escolhemos o sensor ESP8266 para ser o que utilizaremos no nosso projeto:_
 https://www.fernandok.com/2017/10/blog-post.html
