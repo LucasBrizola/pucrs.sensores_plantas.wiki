@@ -1,6 +1,7 @@
-Welcome to the pucrs.sensores_plantas wiki!
+### Welcome to the pucrs.sensores_plantas wiki!
 
-Link úteis:
+**Link úteis:**
+
 _Apresentação em PowerPoint:_
 https://docs.google.com/presentation/d/1elxixpSPhwWEMqbjudHZOjdr6Jw0WL2hTbvz7e_f3gM/edit?usp=sharing
 
@@ -9,6 +10,9 @@ https://www.fernandok.com/2017/10/blog-post.html
 
 _api que simula um sensor, enviando um json com um id e umidade (agradecimento ao Prof Raul da Fundatec que o elaborou:_
 http://fundatec.dev.aioria.com.br/api/v1/humidity
+
+
+***
 
 **projetos que foram usados como referências:**
 
